@@ -541,43 +541,6 @@ Fixes #(issue number)
 
 ## 🏗️ Architecture Overview
 
-### Backend Architecture
-
-```
-backend/
-├── main.py              # FastAPI app entry point
-├── api/                 # API route handlers
-│   ├── torrents.py      # Torrent management endpoints
-│   ├── cloud.py         # Cloud storage endpoints
-│   ├── peers.py         # LAN sync endpoints
-│   └── settings.py      # Settings endpoints
-├── core/                # Core business logic
-│   ├── torrent_manager.py   # Torrent operations
-│   ├── cloud_manager.py     # Cloud upload logic
-│   └── peer_manager.py      # LAN sync logic
-├── models/              # Pydantic data models
-├── services/            # External service integrations
-├── database/            # Database operations
-└── utils/               # Utility functions
-```
-
-### Frontend Architecture
-
-```
-frontend/src/
-├── components/          # Reusable UI components
-│   ├── common/          # Generic components (Button, Modal, etc.)
-│   ├── torrent/         # Torrent-specific components
-│   ├── cloud/           # Cloud sync components
-│   └── lan/             # LAN sync components
-├── pages/               # Page components
-├── context/             # React context providers
-├── hooks/               # Custom React hooks
-├── services/            # API service layer
-├── utils/               # Utility functions
-└── types/               # TypeScript type definitions
-```
-
 ### Key Design Patterns
 
 **Backend Patterns**:
